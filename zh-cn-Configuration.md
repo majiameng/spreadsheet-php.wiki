@@ -1,3 +1,4 @@
+```
 $config = [
     'pathName'=>null,                       //文件存储位置
     'fileName'=>null,                       //文件名称
@@ -9,3 +10,4 @@ $config = [
     'autoDataType'=>true,                   //自动适应文本类型
     'freezePane'=>false,                    //冻结窗格（要冻结的首行首列"B2"，false不开启）
 ];
+```
