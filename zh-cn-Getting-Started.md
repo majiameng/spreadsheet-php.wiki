@@ -1,6 +1,36 @@
 
-* 2.1 excel导出
-* 2.2 excel导入
+### 目录结构
+
+```
+.
+├── config                          配置文件目录
+│   └── TSpreadSheet.php            
+├── example                         事例代码
+│   ├── export.php                  导出事例代码
+│   └── import.php                  导入事例代码
+├── src                             代码源文件目录
+│   ├── Connector
+│   │   ├── Gateway.php             必须继承的抽象类
+│   │   └── GatewayInterface.php    必须实现的接口
+│   ├── Gateways
+│   │   ├── Export.php              导出实例
+│   │   └── Import.php              导入实例
+│   ├── Util
+│   │   └── TConfig.php             配置类
+│   └── TSpreadSheet.php            抽象实例类
+├── composer.json                   Composer File
+├── LICENSE                         MIT License
+├── README_zh_cn.md                 中文文档
+└── README.md                       Documentation
+```
+
+
+### Configuration
+[Configuration](https://github.com/majiameng/spreadsheet-php/wiki/zh-cn-Configuration)
+
+
+* 2.1 excel导出 TSpreadSheet::export()
+* 2.2 excel导入 TSpreadSheet::import()
 
 #### 2.1.excel导出
 
