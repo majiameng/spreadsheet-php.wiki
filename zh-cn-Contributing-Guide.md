@@ -6,7 +6,7 @@
 
 我们相信，开放的合作会带来最好的结果。要为项目做出贡献，请执行以下步骤：
 
-1. **Fork the repository**: 将tinymeng oauthrepository分叉到您自己的GitHub帐户。这将在您的帐户下创建项目的副本。
+1. **Fork the repository**: 将tinymeng spreadsheet-php repository分叉到您自己的GitHub帐户。这将在您的帐户下创建项目的副本。
 
 2. **Clone the repository**: 使用“git Clone”将分叉的存储库克隆到本地计算机。这允许您在本地处理项目。
 
