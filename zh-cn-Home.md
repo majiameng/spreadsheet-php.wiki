@@ -1,12 +1,13 @@
 <h1 align="center">tinymeng/spreadsheet</h1>
 
-欢迎 Star，欢迎 PR！
+Welcome Star, welcome PR ！
 
-> 大家如果有问题要交流，就发在这里吧： [Spreadsheet](https://github.com/majiameng/spreadsheet-php/issues/1) 交流 或发邮件 666@majiameng.com
+> If you have any questions to communicate, please post them here ： [Spreadsheet](https://github.com/majiameng/spreadsheet-php/issues/1) exchange Or Send an email 666@majiameng.com
+
 
 
 # PHP Spreadsheet Class
-基于 `phpoffice/phpspreadsheet` 扩展快速封装使用，避免我们再重复性的造轮子
+Based on the extension of 'phpoffice/phpspreadsheet', we can quickly package and use it to avoid repetitive wheel making.
 
 ## 1.安装
 > composer require tinymeng/spreadsheet ^v1.0 -vvv
