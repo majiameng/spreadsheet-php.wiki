@@ -141,11 +141,11 @@ echo '生成excel路径：'.$path;
 //生成excel路径：E:\spreadsheet-php\example\public\export\20240402\export_demo_2024-04-02_351.xlsx
 ```
 这样直接输出到浏览器中下载
-```
+```php
 $TSpreadSheet->generate()->download($filename);
 ```
 配置参数可以通过配置文件在初始化时传入
-```
+```php
 $config = [
     'pathName'=>null,                       //文件存储位置
     'fileName'=>null,                       //文件名称
