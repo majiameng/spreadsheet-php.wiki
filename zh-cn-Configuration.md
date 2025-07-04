@@ -1,5 +1,6 @@
 ```
 $config = [
+    'creator'=>'',                          //文件创建者
     'pathName'=>null,                       //文件存储位置
     'fileName'=>null,                       //文件名称
     'horizontalCenter'=>true,               //是否居中
@@ -9,5 +10,6 @@ $config = [
     'autoFilter'=>false,                    //自动筛选(是否开启)
     'autoDataType'=>true,                   //自动适应文本类型
     'freezePane'=>false,                    //冻结窗格（要冻结的首行首列"B2"，false不开启）
+    'format'=>false,                        // 是否转换时间格式
 ];
 ```
